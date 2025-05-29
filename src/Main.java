@@ -218,7 +218,7 @@ public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.println("====================================");
-        System.out.println("   ♟ BIENVENUE AU JEU D'ORTHELLO ♟   ");
+        System.out.println("    BIENVENUE AU JEU D'ORTHELLO    ");
         System.out.println("====================================");
         System.out.println("1. Humain vs Humain");
         System.out.println("2. Humain vs IA");

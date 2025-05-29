@@ -83,14 +83,15 @@ public class Jeu {
      * Function pour modifier une case du grille
      */
     public void modifGrille(int ligne,int column){
+       grille.setNombreDeSucc(getNbCoupsPossibles());
+        grille.setNombreDeSuccAdv(simulerEtatPourAvoirnombreDeSuccesurs(this));
         if (estIllicite(ligne, column)) { // Cas où on veut joueur un coup illicite
             return;
         }
         char caractere= getTourJoueur();
         grille.modifEtat(ligne, column, caractere);
         switchPion(ligne, column);
-        grille.setNombreDeSucc(getNbCoupsPossibles());
-        grille.setNombreDeSuccAdv(simulerEtatPourAvoirnombreDeSuccesurs(this));
+
         switchTour(); //switch tour du joueur
     }
 

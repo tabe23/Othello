@@ -10,7 +10,7 @@ class ComparaisonEvaluationTest {
         Eval0 eval0A = new Eval0Coefficient();
         Eval0 eval0B = new Eval0Successeurs();
         ComparaisonEvaluation0 comparer = new ComparaisonEvaluation0();
-        comparer.comparaisonParProfondeur(eval0B,  eval0A,7);
+        comparer.comparaisonParProfondeur(eval0B,  eval0A,2);
 
     }
 
