@@ -79,7 +79,7 @@ public class Jeu {
         grille.modifEtat(4,4,'B');
     }
 
-    /**
+    /**(
      * Function pour modifier une case du grille
      */
     public void modifGrille(int ligne,int column){

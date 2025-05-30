@@ -20,6 +20,7 @@ public class JeuTest {
         assertEquals('N', jeu.getGrille().getEtat()[3][4]);
         assertEquals('N', jeu.getGrille().getEtat()[4][3]);
         assertEquals('B', jeu.getGrille().getEtat()[4][4]);
+        jeu.afficherGrilleDuJeu();
     }
 
     @Test
