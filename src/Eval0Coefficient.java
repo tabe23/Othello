@@ -29,6 +29,6 @@ public class Eval0Coefficient extends Eval0{
 
     @Override
     public String getNom() {
-        return "Eval0 Coefficient";
+        return "Eval0Coefficient";
     }
 }
