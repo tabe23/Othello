@@ -16,7 +16,7 @@ Lorsque vous lancez le jeu, le menu principal apparaît à l’écran :
 2. Humain vs IA
 3. IA vs IA
 0. Quitter
-Choisissez une option:
+Choisissez une options:
 ```
 
 ---
