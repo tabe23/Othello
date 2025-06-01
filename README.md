@@ -1,5 +1,9 @@
 # Guide de démarrage — Jeu d’Othello
 
+---
+#### **Ligne de commande pour lancer l'archive: java -jar othello.jar**
+
+---
 Bienvenue dans notre jeu d’Othello en ligne de commande. Voici quelques explications pour vous aider à naviguer dans le menu et comprendre ce que propose chaque option.
 
 ---
@@ -25,7 +29,7 @@ Choisissez une option:
 
 ### 1. Humain vs Humain
 
-Deux joueurs humains s’affrontent sur le même ordinateur. Vous jouez chacun votre tour en saisissant vos coups via la console. C’est un mode simple pour s’amuser entre amis.
+Deux joueurs humains s’affrontent sur le même ordinateur. Vous jouez chacun votre tour en saisissant vos coups via la console(Ligne et colonne). C’est un mode simple pour s’amuser entre amis.
 
 ---
 
