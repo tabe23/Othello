@@ -5,8 +5,8 @@ public class Jeu {
     private Joueur noir;
     private Joueur blanc;
     private ArrayList<int[]> CoupsPossibles;
-    private Eval0 eval0Noir;
-    private Eval0 eval0Blanc;
+    private Eval0 eval0Noir = new Eval0Coefficient();
+    private Eval0 eval0Blanc = new Eval0PotentielCoup();
     private int profondeur;
 
 
