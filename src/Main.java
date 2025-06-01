@@ -263,7 +263,7 @@ public class Main {
 
     public static int demanderProfondeur(Scanner scanner) {
         System.out.println("Quelle profondeur souhaitez-vous utiliser pour l'IA ?");
-        System.out.print("👉 Entrez un entier positif (ex: 4): ");
+        System.out.print("Entrez un entier positif (ex: 4): ");
         int profondeur = scanner.nextInt();
         while (profondeur <= 0) {
             System.out.print("Veuillez entrer un entier **positif** pour la profondeur: ");
